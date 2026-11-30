@@ -70,12 +70,24 @@ defaults:
       layout: event
       author_profile: false
 
+  # Funded Projects(collection)
+  - scope:
+      path: ""
+      type: funded_projects
+    values:
+      layout: funded_project
+      author_profile: false
+
 collections:
   events:
     output: true
     permalink: /:collection/:name/
 
   project_team:
+    output: true
+    permalink: /:collection/:name/
+
+  funded_projects:
     output: true
     permalink: /:collection/:name/
 

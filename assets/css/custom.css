@@ -125,6 +125,18 @@ img[src$="DRIFT_Primary.png"] {
   margin-top: 1.5rem;
 }
 
+@media (min-width: 64em) {
+  .masthead .greedy-nav .visible-links > li > a {
+    padding-left: 0.2rem;
+    padding-right: 0.2rem;
+    font-size: 0.9em;
+  }
+
+  .masthead .greedy-nav .site-logo img {
+    max-height: 40px;
+  }
+}
+
 footer p {
   font-size: 12px;
 }

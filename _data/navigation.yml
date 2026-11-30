@@ -35,6 +35,8 @@ main:
         url: /funds-prof-dev/
       - title: Call for Reviewers
         url: /funds-reviewers/
+  - title: Funded Projects
+    url: /funded-projects/
   - title: Events
     url: /events/
   - title: Blog
