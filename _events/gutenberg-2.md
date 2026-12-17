@@ -1,8 +1,6 @@
 ---
 title: "Gutenberg 2.0"
 date: "2026-11-03"
-layout: single
-classes: wide
 tags: [Gutenberg, DRIFT]
 ---
 
