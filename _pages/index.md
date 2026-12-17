@@ -39,8 +39,8 @@ feature_row:
   - image_path: assets/images/fp-writing.jpg
     image_caption: "<small><small>Photo by [Alejandro Escamilla](https://unsplash.com/@alejandroescamilla?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/photos/y83Je1OC6Wc?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)</small></small>"
     alt: "Person writing next to laptop"
-    title: "All funds are now open!"
-    excerpt: "Funds 1, 2, 3 and 4 are open for applications"
+    title: "Funds 2 and 4 are Currently Open"
+    excerpt: "Funds 1 and 3 will reopen in early 2027"
     url: "/funds/"
     btn_label: "Fund Details"
     btn_class: "btn--light-outline btn--small"

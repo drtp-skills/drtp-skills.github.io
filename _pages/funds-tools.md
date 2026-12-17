@@ -12,7 +12,7 @@ The total amount of funds available is £350k, spread across two application rou
 
 The maximum allowed duration of each project is 12 months. Successful projects are expected to start within 3 months from being notified of approval for funding.
 
-**The first round of applications is now closed.** The second round of this fund is expected to open in late spring 2027. To be notified when it is opening you can sign up to our mailing list [here](https://mailchi.mp/aec876699acd/subscribe-to-charted).
+**The first round of applications is now closed.** The second round of this fund is expected to open early in 2027 with a late spring deadline. To be notified when it is opening you can sign up to our mailing list [here](https://mailchi.mp/aec876699acd/subscribe-to-charted).
 
 
 ## Purpose
